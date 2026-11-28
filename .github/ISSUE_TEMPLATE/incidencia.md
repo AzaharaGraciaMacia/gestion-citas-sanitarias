@@ -5,14 +5,27 @@ title: "[BUG] "
 labels: bug
 ---
 
-**Requisito o tarea afectada:**
-**Gravedad:** crítica / alta / menor
+**Descripción:**
+
+**Requisito / tarea / prueba:** RFxx · Txx · CP-xx
+**Gravedad:** crítica / alta / menor  <!-- añade también la etiqueta gravedad:… -->
 
 **Pasos para reproducirlo**
 1.
+2.
+3.
 
 **Resultado esperado:**
 
 **Resultado obtenido:**
 
-**Entorno:** local / producción · navegador
+**Entorno:** local / producción · navegador y versión · commit
+
+<!-- No incluyas contraseñas, tokens ni datos personales reales -->
+
+---
+_Rellenar al resolverla:_
+
+**Solución aplicada:** causa, cambio realizado y PR (`Fixes #nº`)
+
+**Comprobación posterior:** fecha, pasos repetidos, caso de prueba y regresión realizados

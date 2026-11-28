@@ -2,7 +2,7 @@
 
 ## Tareas
 - Cada tarea del plan es un **issue** con su identificador en el título (`T23 Solicitud de cita transaccional`), su etiqueta de bloque y su milestone (H1-H7).
-- Tablero de GitHub Projects con las columnas **Pendiente → En curso → En revisión → Hecho**. Como máximo 2 tareas en curso a la vez.
+- Tablero de GitHub Projects con las columnas **Pendiente → En curso → En revisión → Realizado**. Como máximo 2 tareas en curso a la vez.
 
 ## Ciclo semanal
 1. **Inicio de semana:** elegir las tareas según el cronograma, priorizando el camino crítico.
