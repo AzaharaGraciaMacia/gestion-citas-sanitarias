@@ -61,6 +61,12 @@ Toda la documentación del proyecto está en la carpeta [`docs/`](docs/):
 - [Registro de riesgos](docs/riesgos.md)
 - [Registro de decisiones](docs/decisiones.md)
 - [Seguimiento semanal](docs/seguimiento.md)
+- [Plan de seguimiento y control](docs/seguimiento-control.md)
+- [Indicadores de calidad](docs/indicadores.md)
+- [Registro de pruebas](docs/pruebas.md)
+- [Registro de cambios](docs/cambios.md)
+- [Matriz de requisitos](docs/requisitos.md)
+- [Evaluación con usuarios](docs/evaluacion-usuarios.md)
 - [Entregas de cada fase (PDF)](docs/fases/)
 
 ## Seguridad
